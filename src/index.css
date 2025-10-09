@@ -1,0 +1,9 @@
+@import "tailwindcss";
+/* En faisant ca j'active tous les themes dispo sur daisyui et je dois choisir un dans <html data-theme> */
+@plugin "daisyui" {
+  themes: all;
+}
+/* Pour ajouter l'effet smooth du scroll */
+html {
+  scroll-behavior: smooth;
+}
