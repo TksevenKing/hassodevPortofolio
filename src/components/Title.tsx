@@ -6,7 +6,7 @@ interface TitleProps {
 
 function Title({titre} : TitleProps) {
     return (
-        <h1 className="uppercase text-center font-bold text-3xl">
+        <h1 className="uppercase text-center font-bold text-3xl text-info">
             {titre}
         </h1>
     )

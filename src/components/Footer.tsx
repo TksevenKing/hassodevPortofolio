@@ -7,7 +7,7 @@ const Footer = () => {
 
                 <Container className="w-10 h-10" />
                 <p className="font-bold">
-                    OUMARKING
+                    HasSo
                     <span className="text-info">DEV</span>
                 </p>
                 <p>Copyright © {new Date().getFullYear()} -  Tous droits réservés</p>

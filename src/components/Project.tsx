@@ -65,36 +65,45 @@ const projects = [
         image: img6,
     },
 ];
-
+// Code pour effet de transition au survol 
+// transition-all duration-300 ease-in-out
+//         hover:scale-105 hover:shadow-2xl hover:-translate-y-2
 const Projects = () => {
     return (
         <div className="mt-20" id="Projects">
             <div className="mb-10 pt-10" id="project">
-                <Title titre="Mes Projets"  />
+                <Title titre="Nos réalisations"  />
             </div>
             
             <div className="grid md:grid-cols-3 gap-4">
-                {projects.map((project) => (
-                    <div key={project.id} className="bg-base-300 p-5 h-fit rounded-xl shadow-lg ">
+                {projects.map((project, index) => (
+                    <div key={project.id} 
+                        // Les 3 lignes qui suivent pour activer au scroll sur cette component
+                        data-aos="fade-up"
+                        data-aos-delay={index * 300}
+                        data-aos-duration="600"
+                        className="bg-base-300 p-5 h-fit rounded-xl shadow-lg 
+                                transition-all duration-300 ease-in-out
+                                hover:scale-105 hover:shadow-2xl hover:-translate-y-2">
                         <img
                             src={project.image}
                             alt={project.title}
                             className="w-full rounded-xl h-56 object-cover"
                         />
                         <div>
-                            <h1 className="my-2 font-bold">
+                            <h1 className="my-2 font-bold ">
                                 {project.title}
                             </h1>
-                            <p className="text-sm">{project.description}</p>
+                            <p className="text-sm mb-3">{project.description}</p>
 
                         </div>
-                        <div className="flex flex-wrap gap-2 my-3">
+                        {/* <div className="flex flex-wrap gap-2 my-3">
                             {project.technologies.map((tech) => (
                                 <span className="badge badge-info badge-sm">
                                     {tech}
                                 </span>
                             ))}
-                        </div>
+                        </div> */}
                         <div className="flex">
                             <a className="btn btn-info w-2/3" href={project.demoLink}>
                                 Demo
