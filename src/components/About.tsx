@@ -7,20 +7,20 @@ import { CodeXml, WandSparkles, Smartphone } from "lucide-react"
 const ServiceSections = [
     {
         id: 1,
-        title: "Dev. WEB",
+        title: "Dev. WEB/MOBILE ",
         description: "Grâce à notre expertise, nous adaptons le développement de votre projet web, site vitrine, site sur mesure et  e-commerce en fonction de vos spécificités.",
         icon: <CodeXml className="text-info scale-150 md:scale-350" />,
     },
     {
         id: 2,
         title: "Design Graphique",
-        description: "Avec une passion et un esprit d’innovation, nous créons des graphiques attractifs qui reflètent parfaitement l’image de votre entreprise",
+        description: "Avec une passion et un esprit d’innovation, nous créons des graphiques attractifs qui reflètent parfaitement l’image de votre entreprise.",
         icon: <WandSparkles className="text-info scale-150 md:scale-250" />,
     },
     {
         id: 3,
-        title: "Dev MOBILE",
-        description: "Créer des interfaces utilisateur attrayantes et fonctionnelles est  priorité.",
+        title: "Intégration IA",
+        description: "Optimisez vos services avec l’intelligence artificielle. Nous intégrons des chatbots intelligents, systèmes RAG et solutions d’automatisation pour rendre vos applications plus performantes, réactives et innovante.",
         icon: <Smartphone className="text-info scale-150 md:scale-250" />,
     },
 ];

@@ -16,7 +16,7 @@ function App() {
       AOS.init({
         duration: 800,
         easing: 'ease-out',
-        once: true,
+        once: false,
         offset: 100
       });
     }, []);
